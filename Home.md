@@ -1,1 +1,1 @@
-Welcome to the wikirepo wiki!
+- [TIC-80](../TIC-80)
